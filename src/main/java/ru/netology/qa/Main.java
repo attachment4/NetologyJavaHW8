@@ -8,7 +8,7 @@ public class Main {
         post.passport = "4444 № 444444";
         post.surname = "Иванов";
         post.patronomyc = "Иванович";
-        post.subscription = "true";
+        post.subscription = Boolean.parseBoolean("true");
         post.phone = "+7 (999) 999-99-99";
 
         post.birthdate = new FormDate();

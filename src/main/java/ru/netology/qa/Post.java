@@ -5,7 +5,7 @@ public class Post {
     public String passport;
     public String surname;
     public String phone;
-    public String subscription;
+    public boolean subscription;
     public String patronomyc;
     public FormDate birthdate;
 }
